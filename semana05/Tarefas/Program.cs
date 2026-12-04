@@ -11,5 +11,10 @@ class Program
         TarefaDeMatematica t2 = new TarefaDeMatematica("Humberto", "Conjuntos", "3", "4-7");
         Console.WriteLine(t2.ObterResumo());
         Console.WriteLine(t2.ObterListaDeTarefas());
+
+        TarefaDeRedacao tr = new TarefaDeRedacao("Diane", "História", "Guerra Mundial");
+        Console.WriteLine(tr.ObterResumo());
+        Console.WriteLine(tr.ObterInformacoesDaRedacao());
+
     }
 }
