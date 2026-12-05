@@ -1,25 +1,15 @@
 using System;
+/*
+    Implementação adicional:
+    
+    Sorteio de mensagens e perguntas sem repetição.
+*/
 
 class Program
 {
     static void Main(string[] args)
     {
-        /*
-         * REQUISITOS ADICIONAIS DE CRIATIVIDADE:
-         *
-         * 1. Sorteio de mensagens e perguntas sem repetição
-         *    até que todos os itens tenham sido utilizados.
-         *
-         * 2. Contador de atividades realizadas durante
-         *    a execução do programa.
-         *
-         * 3. Validação da duração e das opções do menu.
-         *
-         * 4. Encerramento automático da atividade de
-         *    listagem, mesmo sem pressionar ENTER.
-         *
-         * 5. Respostas vazias não são contabilizadas.
-         */
+
 
         AtividadeRespiracao respiracao =
             new AtividadeRespiracao();
